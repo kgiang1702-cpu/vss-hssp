@@ -57,3 +57,8 @@ V2.9 · Mỗi khi chỉnh màu, tự tra Drive SICKO MODE theo references/mau.md
 ## V3.0 • Tra HSSP cũ trước khi hỏi về vải và bảo quản
 
 Bắt buộc làm bước “Rà soát HSSP cùng chất liệu và màu” trong references/quy-trinh.md trước khi hỏi người dùng hoặc dựng brief. Áp dụng cho mọi SKU. Dùng hướng dẫn chung đã kiểm chứng và chỉ giữ phần liên quan đến màu trong đợt này. Ghi nguồn từng quyết định vào bản kiểm tra nội bộ.
+
+## V3.1 • Chỉ hiện kết quả khi gửi bản duyệt
+- Gửi PNG ngay trong câu trả lời cuối nếu hỗ trợ, kèm tệp hoặc liên kết trực tiếp đã kiểm tra, ghi rõ SKU và tên sản phẩm. Khi được hỏi gửi lại, gửi chính bản mới nhất. Đừng chỉ nói ảnh nằm phía trên hoặc dựa vào ảnh xem thử trong công cụ.
+- Khi đã có bản demo, dùng lại tệp, không tìm Canva. Khi cần tra cứu, ưu tiên đọc thẳng ID đã biết. Không chèn danh sách Search results, ảnh trung gian, nhật ký hay thẻ tìm kiếm vào câu trả lời. Nếu nền tảng tự hiện thẻ, vẫn đặt đường dẫn bản duyệt đầu câu trả lời. Không đổi quyền chia sẻ.
+- Chỉ thêm câu hỏi cần thiết hoặc lưu ý ảnh hưởng đến duyệt. Vẫn chờ duyệt nội dung trước PNG và duyệt PNG trước khi tạo Canva.

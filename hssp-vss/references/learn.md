@@ -12,3 +12,6 @@ v2.9 · Đã tra được SICKO MODE. Lưu hai nguồn ATL01 gốc cùng quy t�
 
 ### 21/12/2026 • Chạy thử ACL02 • Đã xác nhận
 Trước đây hỏi bảo quản khi gặp nhóm vải khác Rib. Nay bắt buộc rà cột I, K, M và nội dung HSSP trước khi hỏi. Nguồn TỔNG QUAN MẪU hàng 11–13, 22 và https://www.canva.com/design/DAHaHwJ1EVg/edit trang 1, 3, 5. Áp dụng cách tra cho mọi SKU, chỉ áp dụng ngoại lệ hai định lượng cho ACL02 theo phản hồi người dùng.
+
+### 21/12/2026 • Phản hồi duyệt ACL02 • Đã xác nhận
+Người duyệt thấy thẻ tìm kiếm Canva nhưng không tìm được PNG. Áp dụng chung cho mọi SKU. Đổi từ chỉ xem ảnh trong công cụ sang giao tệp hoặc link trực tiếp trong câu trả lời cuối. Kiểm tra bằng cách gửi lại demo có sẵn mà không gọi tìm kiếm Canva.
