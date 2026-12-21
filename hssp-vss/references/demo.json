@@ -1,0 +1,41 @@
+{
+  "sku": "ATL08",
+  "season": "Thu Đông 2026",
+  "date": "15/12/2026",
+  "form": "Áo tay lửng ôm, cổ đính nút",
+  "brief": "Khách hàng nữ 20–30 tuổi. Áo phù hợp để đi học, đi làm hoặc đi chơi khi trời mát.",
+  "features": [
+    "Áo ôm sát, dài qua eo, tạo điểm nhấn ở eo.",
+    "Mặc cổ chữ V phía trước để lộ xương quai xanh. Khi xoay cổ chữ V ra sau, thân trước kín hơn và lưng áo mở nhẹ.",
+    "Hàng nút giả xà cừ tạo điểm nhấn dọc viền cổ."
+  ],
+  "care": [
+    "Ngâm riêng áo đen và nâu trong nước mát 30 phút. Giặt riêng 1–2 lần đầu.",
+    "Tách màu sáng và tối khi giặt máy.",
+    "Với áo vàng, ưu tiên nội y tiệp màu da."
+  ],
+  "photos": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png",
+    "8.png",
+    "9.png"
+  ],
+  "captions": [
+    "Đen #178",
+    "Vàng #10",
+    "Nâu #130",
+    "Mặc cổ chữ V về phía trước",
+    "Mặc cổ chữ V về phía sau",
+    "Mẫu mặc size S • 1m60 • 43 kg • Ngực 80 cm • Eo 58 cm"
+  ],
+  "fabric_id": "rib260",
+  "colors": "Vàng #10, đen #178, nâu #130",
+  "trims": "11 nút tròn giả xà cừ màu xanh",
+  "note": "Xác nhận màu nút xanh và tên màu Nâu / Nâu cafe. Đợt 2 dự kiến có xanh bơ #08 và da #57.",
+  "measurements": "SIZE S M L\nA DÀI ÁO 51-52-53\nB NGANG NGỰC 32-34-36\nVÒNG NGỰC <84-88-92\nVÒNG EO <68-72-76"
+}

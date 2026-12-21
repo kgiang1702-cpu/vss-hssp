@@ -1,0 +1,32 @@
+name: VSS HSSP
+on:
+  push:
+    branches: [main]
+    paths: ['hssp-vss/**', 'install.py', 'requirements.txt', '.github/workflows/release.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hssp-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    if: github.event.repository.private && github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Test and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          python -B hssp-vss/scripts/test_size.py
+          test "$(gh api repos/$GITHUB_REPOSITORY --jq .visibility)" = private
+          if git tag --points-at HEAD | grep -Eq '^v[0-9]+\.[0-9]$'; then exit 0; fi
+          last=$(git tag -l | grep -E '^v[0-9]+\.[0-9]$' | sort -V | tail -1)
+          tag=$(python version.py "${last:-v2.6}")
+          echo "$tag" > VERSION
+          zip -qr "hssp-vss-$tag.zip" hssp-vss install.py README.md requirements.txt VERSION -x '*__pycache__*'
+          gh release create "$tag" "hssp-vss-$tag.zip" --target "$GITHUB_SHA" --title "VSS HSSP $tag" --generate-notes

@@ -1,0 +1,165 @@
+[
+  {
+    "sku": "AHD02",
+    "name": "Coco",
+    "page": 14,
+    "fabric": "Rib cotton",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "chest": [
+      30,
+      32,
+      34,
+      36
+    ],
+    "waist": [
+      24,
+      26,
+      28,
+      30
+    ],
+    "length": [
+      46,
+      48,
+      50,
+      52
+    ],
+    "method": "tính cả dây",
+    "tolerance": 1.5,
+    "bust": [
+      84,
+      88,
+      92,
+      96
+    ],
+    "belt": [
+      66,
+      70,
+      74,
+      78
+    ]
+  },
+  {
+    "sku": "AY02",
+    "name": "Sera",
+    "page": 21,
+    "fabric": "Nylon 8913",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "chest": [
+      30,
+      32,
+      34,
+      36
+    ],
+    "waist": [
+      27,
+      29,
+      31,
+      33
+    ],
+    "length": [
+      54,
+      54,
+      55,
+      55
+    ],
+    "method": "từ đỉnh dây",
+    "tolerance": 1,
+    "bust": [
+      81,
+      85,
+      89,
+      93
+    ],
+    "belt": [
+      64,
+      68,
+      72,
+      74
+    ]
+  },
+  {
+    "sku": "ATD03",
+    "name": "Ember",
+    "page": "Ảnh Ember Top đen do người dùng xác nhận",
+    "fabric": "Rib cotton",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "chest": [
+      30,
+      32,
+      34
+    ],
+    "length": [
+      33,
+      34,
+      35
+    ],
+    "method": "A ngang ngực, B dài áo",
+    "bust": [
+      82,
+      86,
+      90
+    ],
+    "belt": [
+      66,
+      70,
+      74
+    ]
+  },
+  {
+    "sku": "ATL07",
+    "name": "Lindsey Top",
+    "page": "Bảng ATL07 30/11/2026 và xác nhận theo Coco Top",
+    "fabric": "Rib cotton",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "chest": [
+      30,
+      32,
+      34,
+      36
+    ],
+    "waist": [
+      24,
+      26,
+      28,
+      30
+    ],
+    "length": [
+      45,
+      46,
+      47,
+      48
+    ],
+    "method": "từ đỉnh vai tới lai",
+    "bust": [
+      84,
+      88,
+      92,
+      96
+    ],
+    "belt": [
+      66,
+      70,
+      74,
+      78
+    ]
+  }
+]
