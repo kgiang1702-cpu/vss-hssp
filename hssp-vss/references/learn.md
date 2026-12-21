@@ -8,3 +8,4 @@
 2.6 | Kế thừa màu cùng vải và hệ màu. ATL07 chờ ảnh chuẩn ATL01 Hura từ Drive Đồ Nữ cho hồng #02 và đỏ mận #345. Chỉ đổi màu áo fitting, giữ da đã duyệt. Chưa xác minh mã đỏ mận ở ATL01.
 v2.7 · Chuẩn hóa sổ tay, danh mục nguồn, phân nhánh theo sản phẩm và tiêu chí đạt. Xem README.md.
 v2.8 · Cho phép lấy mẫu màu từ bảng màu hoặc ảnh vải chuẩn để cân nhiều SKU cùng chất và hệ màu. Xem mau.md.
+v2.9 · Đã tra được SICKO MODE. Lưu hai nguồn ATL01 gốc cùng quy tắc đo và dùng lại theo chất liệu.

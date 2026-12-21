@@ -52,3 +52,4 @@ Khi cùng chất liệu và cùng hệ màu, có thể lấy ảnh màu đã duy
 
 ## V2.8 · Hút màu liên SKU
 Đọc references/mau.md khi làm hình. Có thể lấy mẫu RGB và HEX từ ảnh chuẩn để cân màu nhiều SKU cùng chất và hệ màu. Lưu nguồn, kiểm tra riêng từng SKU và phân biệt mã nhà cung cấp.
+V2.9 · Mỗi khi chỉnh màu, tự tra Drive SICKO MODE theo references/mau.md. Hai ảnh ATL01 gốc thay bảng màu JPEG cũ.

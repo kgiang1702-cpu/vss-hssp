@@ -10,4 +10,14 @@
 1. Ưu tiên ô màu số đã duyệt trên bảng màu gốc. Kiểm tra đúng SKU, phiên bản vải, tên màu và mã nhà cung cấp. Nếu chỉ có ảnh tham chiếu, ghi rõ giới hạn do nén và ánh sáng. Không suy diễn màu thật của vải từ HEX.
 2. Đọc theo sRGB. Lấy trung bình vùng 11 × 11 px ở tâm ô màu đủ lớn, tránh viền. Nếu chỉ có ảnh áo, lấy nhiều vùng sáng vừa, loại bóng, phản quang, nút và đường may, dùng trung vị. Lưu tọa độ, ảnh nguồn, RGB, HEX, trạng thái duyệt và các SKU áp dụng.
 3. Mỗi SKU phải khớp chất và hệ màu, xác minh mã tương ứng. Chỉ cân vùng vải trên ảnh sản phẩm và các góc fitting. Giữ da, quần, nền, nút, vân và độ nổi khối. Không tô phẳng theo HEX. So ảnh trước và sau, kiểm lại từng góc trước khi đưa lên Canva. Nếu mẫu chuẩn thay đổi, rà các SKU liên quan, không tự sửa hồ sơ khác.
-4. Ví dụ ATL01 Hura Top → ATL07 Lindsey Top. Nguồn vss-thong-tin-mo-ta-san v1.4, references/mo-ta-1/ref-mota1-01-atl01-hura-9mau.jpg (1024 × 461). Tâm (851,185) hồng RGB 250/219/234 #FADBEA. Tâm (851,231) đỏ mận RGB 102/30/41 #661E29. Đây là tham chiếu ảnh JPEG chờ duyệt màu trên ATL07. Không thay mã thương mại #02 và #345 bằng HEX. Không dùng ô tím mận.
+
+## SICKO MODE · Nguồn ưu tiên v2.9
+
+Tự duyệt [thư mục gốc](https://drive.google.com/drive/folders/15KCVjgjEpTwMr1cK0ZvehHpQ5sZzau5C) theo nhóm sản phẩm → SKU → MOCKUP → MANOCANH → 1x1 hoặc 3x4. Dùng danh sách tệp trực tiếp từng thư mục nếu tìm toàn Drive không ra. Ưu tiên ảnh người dùng chỉ định mới nhất và ảnh gốc đã xác minh trên Drive. Nếu không đọc được hoặc màu mâu thuẫn, hỏi đúng phần thiếu. Không dùng bảng JPEG 9 màu v2.8 làm chuẩn.
+
+[ATL01 · 1x1](https://drive.google.com/drive/folders/17jpJYUMYRbwvzGir6uHk4D-3eqhPQHPb) dùng cho ATL07 và các SKU cùng chất, cùng hệ màu đã xác minh. Lấy trung bình từng vùng sRGB 45 × 45 px ở giữa thân theo chiều ngang tại 32%, 53%, 68% chiều cao toàn ảnh. Dùng trung vị từng kênh. Đo lại khi tệp thay đổi hoặc bố cục khác. Không lấy vị trí này máy móc cho mẫu khác.
+
+- [3x4 Hong.png](https://drive.google.com/file/d/1QLLPh5Hih-HOK4yL-0_poTl6SYwbX9h2/view) · Hồng #02 · RGB 247/225/229 · #F7E1E5.
+- [ATL01_DOMAN.jpg](https://drive.google.com/file/d/1b0blz17TCzYbGGvyYdCujCBXudI-pP9H/view) · Đỏ mận #345 · RGB 78/32/36 · #4E2024.
+
+Đây là mốc cân màu ảnh, không phải màu tuyệt đối của vải. Giữ sáng tối thật và so lại từng góc trước khi duyệt.

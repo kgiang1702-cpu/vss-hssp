@@ -29,7 +29,7 @@ R&D dùng skill này để thông báo sản phẩm mới cho Media và Marketin
 | [Canva đơn ATL08](https://canva.link/ddeeu8egev3uho2) và [Canva đôi ATL05 + ATL06](https://canva.link/glil5plz4u98fw6) | Cần quyền sao chép. Trong gói có don.png và doi.png để xem bố cục. Không cắt logo từ ảnh mẫu. |
 | Thư mục references · sheet.json, materials.json, history.json | Có dữ liệu mẫu, mô tả vải và lịch sử đối chiếu. Tra lại nguồn hiện hành trước khi dùng. ATD03.txt là ví dụ. ATL07-brief.md còn chờ duyệt. |
 | ATL07-v3-truoc.png, ATL07-v4-nghieng.png, ATL07-v3-sau.png | Có sẵn chuẩn da đã duyệt. Mỗi SKU cần ảnh mặc thật của chính SKU đó. |
-| Drive Đồ Nữ · ATL01 | Chưa kèm ảnh chuẩn hồng #02 và đỏ mận #345. Khi đối chiếu ATL07 cần link đọc được hoặc PNG đúng màu đã duyệt. Mã nhà cung cấp không phải mã HEX. |
+| [Drive SICKO MODE](https://drive.google.com/drive/folders/15KCVjgjEpTwMr1cK0ZvehHpQ5sZzau5C) | Đã xác minh hai ảnh ATL01 hồng và đỏ mận. Xem [nguồn màu](references/mau.md). Kiểm tra quyền và phiên bản mỗi lần dùng. |
 
 **Nhật ký mỗi hồ sơ** — Ghi tên trường, giá trị, SKU, link hoặc tệp, dòng hoặc trang, ngày kiểm tra, trạng thái và người duyệt. Phân biệt “đã đối chiếu”, “đề xuất”, “thiếu”, “mâu thuẫn” và “đã duyệt”. Khi hai nguồn lệch nhau, đưa cả hai giá trị ra hỏi.
 
