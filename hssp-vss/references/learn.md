@@ -9,3 +9,6 @@
 v2.7 · Chuẩn hóa sổ tay, danh mục nguồn, phân nhánh theo sản phẩm và tiêu chí đạt. Xem README.md.
 v2.8 · Cho phép lấy mẫu màu từ bảng màu hoặc ảnh vải chuẩn để cân nhiều SKU cùng chất và hệ màu. Xem mau.md.
 v2.9 · Đã tra được SICKO MODE. Lưu hai nguồn ATL01 gốc cùng quy tắc đo và dùng lại theo chất liệu.
+
+### 21/12/2026 • Chạy thử ACL02 • Đã xác nhận
+Trước đây hỏi bảo quản khi gặp nhóm vải khác Rib. Nay bắt buộc rà cột I, K, M và nội dung HSSP trước khi hỏi. Nguồn TỔNG QUAN MẪU hàng 11–13, 22 và https://www.canva.com/design/DAHaHwJ1EVg/edit trang 1, 3, 5. Áp dụng cách tra cho mọi SKU, chỉ áp dụng ngoại lệ hai định lượng cho ACL02 theo phản hồi người dùng.

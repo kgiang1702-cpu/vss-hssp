@@ -34,3 +34,11 @@ Các điểm kiểm tra ban đầu
 ## /learn
 
 Mỗi khi nhận prompt hoặc phản hồi trong ngữ cảnh truy cập được, kể cả khi không gõ /learn, phân loại quy tắc chung, ngoại lệ theo SKU và ví dụ. Ghi thay đổi có ý nghĩa vào references/learn.md kèm nguồn, phạm vi, giá trị trước/sau và trạng thái. Gộp quy tắc chung rõ ràng vào quy trình, số riêng theo SKU chỉ cập nhật lịch sử khi được duyệt. Bỏ trùng, hỏi khi mâu thuẫn, không lưu thông tin cá nhân không cần thiết. Kiểm thử lại và đóng gói phiên bản mới nếu thay đổi. Khi không có quyền ghi bản chính, trả bản cập nhật để dùng tiếp. Không tuyên bố đồng bộ các cuộc trò chuyện ngoài phạm vi truy cập.
+
+## Rà soát HSSP cùng chất liệu và màu
+
+1. Đọc đủ các dòng có dữ liệu trên TỔNG QUAN MẪU, kiểm tra lại tiêu đề E–M. Dò cột K theo tên vải, mã bảng và định lượng. Chuẩn hóa chữ hoa, khoảng trắng và dấu để tìm ứng viên (Umi, Umì), kiểm tra đúng cột để loại tên sản phẩm chứa chuỗi tương tự. Đối chiếu với Thư viện vải. Với nhiều loại vải, xử lý từng loại riêng.
+2. So cột M theo tên và mã màu, giữ số 0 đầu mã. Mở các HSSP từ liên kết ở cột I. Nếu chỉ có tên, tìm trên Canva theo SKU, kiểm tra mã ở đầu từng trang, cả file ghép. Ưu tiên cùng mã vải, định lượng và mã màu. Khi chỉ khớp tên vải hoặc khác định lượng, chỉ kế thừa phần có bằng chứng áp dụng chung hoặc được người dùng chỉ định.
+3. Đọc phần chất liệu, giặt và bảo quản của từng mã. Tái sử dụng nội dung đã duyệt khi tương thích. Giữ đúng thời gian ngâm, số lần giặt riêng và phạm vi màu. Loại hướng dẫn cho phụ liệu hoặc màu không có ở mẫu mới. Không tự suy màu cần ngâm theo cảm nhận. Không chuyển thông số mẫu mặc, công năng, phụ liệu hay số đo giữa SKU.
+4. Trong báo cáo nội bộ ghi tab, hàng, SKU, URL, trang, biến thể vải, màu và nội dung dùng chung. Khi nguồn đồng nhất, tự áp dụng. Chỉ hỏi phần còn thiếu, không truy cập được hoặc mâu thuẫn sau đối chiếu. Nếu chưa có ánh xạ màu với định lượng, liệt kê các loại đã xác nhận, không tự gán từng màu.
+5. Kiểm thử ACL02 trên dữ liệu lần 1. Dò được ATD10, ATD02, ATD04 với AT17375 và nhận ra tím lilac #81 ở ATD10. Người dùng xác nhận áp dụng chung cho cả hai loại Umi của ACL02. Ngâm riêng đen và tím trong nước mát 30 phút, giặt riêng 1–2 lần đầu, những lần giặt máy sau tách sáng và tối. Không áp quy tắc này mặc định cho mọi áo tím.
