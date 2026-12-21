@@ -49,3 +49,6 @@ Mỗi ý công năng gắn chi tiết với một lợi ích chính, ưu tiên f
 
 ## V2.6 • Kế thừa màu sản phẩm
 Khi cùng chất liệu và cùng hệ màu, có thể lấy ảnh màu đã duyệt của SKU trước làm chuẩn cho PNG sản phẩm và fitting. Đọc references/mau.md trước khi chỉnh. Quy tắc này ưu tiên khi người dùng chỉ định nguồn đối chiếu khác với ảnh chụp.
+
+## V2.8 · Hút màu liên SKU
+Đọc references/mau.md khi làm hình. Có thể lấy mẫu RGB và HEX từ ảnh chuẩn để cân màu nhiều SKU cùng chất và hệ màu. Lưu nguồn, kiểm tra riêng từng SKU và phân biệt mã nhà cung cấp.

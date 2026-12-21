@@ -89,3 +89,6 @@ So da ba góc với ảnh chuẩn, nhất là cánh tay góc nghiêng. Tránh tr
 | Canva là bản sao, từng thành phần sửa được, khớp PNG duyệt | Chưa duyệt PNG, sửa trực tiếp mẫu gốc hoặc dán cả trang thành một ảnh. |
 
 **Báo kết quả** — Ghi SKU, phiên bản, phần đã hoàn tất, nguồn đối chiếu, vấn đề cần quyết định và bước kế tiếp. Chỉ ghi “đạt” khi mọi mục áp dụng đều đạt. Ghi lý do cho mục không áp dụng.
+
+## 8. Dùng lại màu giữa các mã
+Xem [hướng dẫn hút màu](references/mau.md). Team cung cấp ảnh chuẩn và thông tin vải. Lưu RGB, HEX, nguồn và phạm vi áp dụng. Màu số chỉ hướng dẫn chỉnh ảnh, giữ mã màu nhà cung cấp trên HSSP.
